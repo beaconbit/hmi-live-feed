@@ -1,0 +1,5 @@
+Starting screenshot server on port 1234
+Screenshots will be saved to /opt/posting/screenshots
+API key loaded from environment variable OCR_SPACE_API_KEY
+Request: POST /frame, Content-Type: image/jpeg, Transfer-Encoding: [], Content-Length: 415
+2026-03-03 00:58:53 Saved screenshot: 032.jpg (415 bytes)

@@ -1,0 +1,22 @@
+{
+  "output": {
+    "choices": [
+      {
+        "message": {
+          "role": "assistant",
+          "content": [
+            {
+              "text": "{\"state\": \"normal state\", \"error_text\": \"\"}"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "request_id": "mock-request-id-123456",
+  "usage": {
+    "total_tokens": 100,
+    "input_tokens": 80,
+    "output_tokens": 20
+  }
+}
